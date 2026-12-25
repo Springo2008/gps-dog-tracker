@@ -1,4 +1,4 @@
-// HUND (Tx): GPS + LoRa transmitter. No display, no compass.
+// DOG (Tx): GPS + LoRa transmitter. No display, no compass.
 // Heltec Wireless Stick Lite V3 (ESP32-S3 + SX1262), board: Heltec Wireless Stick Lite(V3)
 // Libraries: RadioLib, TinyGPSPlus
 //
