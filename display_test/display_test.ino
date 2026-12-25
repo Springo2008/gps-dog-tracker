@@ -34,7 +34,7 @@ void loop() {
   tft.setTextColor(ST77XX_CYAN);
   tft.setTextSize(2);
   tft.setCursor(14, 10);
-  tft.print("HAND RX");
+  tft.print("HANDHELD RX");
   tft.setTextSize(1);
   tft.setCursor(14, 140);
   tft.print("128x160 ST7735S");

@@ -1,4 +1,4 @@
-// HAND (Rx): GPS + LoRa receiver + 1.8" ST7735S. No compass.
+// HANDHELD (Rx): GPS + LoRa receiver + 1.8" ST7735S. No compass.
 // Heltec Wireless Stick Lite V3 (ESP32-S3 + SX1262), board: ESP32S3 Dev Module
 // Libraries: Adafruit GFX, Adafruit ST7735 and ST7789, RadioLib, TinyGPSPlus
 //
